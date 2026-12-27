@@ -215,6 +215,7 @@ export default function App() {
     <footer className="border-t border-rule">
       <div className={`${frame} flex flex-wrap items-center justify-between gap-x-8 gap-y-3 py-7 sm:py-9`}>
         <a href="#home" className="inline-flex min-h-11 items-center text-sm font-semibold tracking-[0.16em]">ERIKSSON ARCHITECTURE</a>
+        <span>Website built by <a href="https://www.everpagestudio.com" target="_blank" rel="noopener noreferrer">EverpageStudio</a></span>
         <address className="text-sm text-slate not-italic">Dallas Design District · Dallas, TX 75207</address>
       </div>
     </footer>
