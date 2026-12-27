@@ -1,0 +1,10 @@
+{
+  "description": "Explore Eriksson Architecture’s Dallas-area portfolio and design services, and contact the studio to discuss residential, commercial, and adaptive reuse projects.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
